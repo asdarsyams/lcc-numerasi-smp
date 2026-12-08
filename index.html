@@ -98,25 +98,76 @@
             <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between py-3 gap-3">
                 <!-- Identitas Sekolah & Logo Interaktif -->
                 <div class="flex items-center justify-between gap-3">
-                    <div class="flex items-center gap-3.5">
+                    <div class="flex items-center gap-3.5 sm:gap-4">
                         <div class="relative group shrink-0">
                             <label for="logo-upload-input" title="Klik untuk mengganti logo sekolah" class="cursor-pointer block">
-                                <div id="school-logo-wrapper" class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-emerald-900 border-2 border-yellow-400 shadow-md flex items-center justify-center overflow-hidden transition-transform group-hover:scale-105">
-                                    <!-- Default SVG Emblem SMP As'adiyah Al-Anshar -->
-                                    <svg id="default-school-svg" viewBox="0 0 120 120" class="w-full h-full">
-                                        <circle cx="60" cy="60" r="58" fill="#065f46" stroke="#facc15" stroke-width="3"/>
-                                        <g fill="#facc15">
-                                            <polygon points="60,8 56,30 64,30"/>
-                                            <polygon points="42,13 43,33 50,31"/>
-                                            <polygon points="78,13 70,31 77,33"/>
-                                            <polygon points="26,24 33,40 39,36"/>
-                                            <polygon points="94,24 81,36 87,40"/>
+                                <div id="school-logo-wrapper" class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#026928] border-2 border-yellow-300 shadow-md flex items-center justify-center overflow-hidden transition-transform group-hover:scale-105">
+                                    <!-- SVG Presisi Logo SMP As'adiyah Al-Anshar -->
+                                    <svg id="default-school-svg" viewBox="0 0 300 300" class="w-full h-full">
+                                        <defs>
+                                            <path id="arabic-arc" d="M 85,122 A 65,65 0 0,1 215,122" />
+                                            <path id="bottom-arc" d="M 48,215 Q 150,275 252,215" />
+                                        </defs>
+                                        <!-- Lingkaran Hijau Tua Dasar -->
+                                        <circle cx="150" cy="150" r="147" fill="#026928" />
+                                        
+                                        <!-- 17 Sinar Matahari Kuning -->
+                                        <g fill="#ffff00">
+                                            <polygon points="150,6 142,64 158,64" />
+                                            <polygon points="131,15 132,66 141,65" />
+                                            <polygon points="169,15 159,65 168,66" />
+                                            <polygon points="111,22 121,69 130,66" />
+                                            <polygon points="189,22 170,66 179,69" />
+                                            <polygon points="94,35 110,74 119,70" />
+                                            <polygon points="206,35 181,70 190,74" />
+                                            <polygon points="75,44 100,80 109,75" />
+                                            <polygon points="225,44 191,75 200,80" />
+                                            <polygon points="62,62 91,89 98,82" />
+                                            <polygon points="238,62 202,82 209,89" />
+                                            <polygon points="48,79 83,99 89,91" />
+                                            <polygon points="252,79 211,91 217,99" />
+                                            <polygon points="40,101 77,111 81,102" />
+                                            <polygon points="260,101 219,102 223,111" />
+                                            <polygon points="35,120 74,122 76,114" />
+                                            <polygon points="265,120 224,114 226,122" />
                                         </g>
-                                        <path d="M 38 52 A 22 22 0 0 1 82 52 Z" fill="#facc15"/>
-                                        <rect x="14" y="53" width="92" height="22" rx="4" fill="#064e3b" stroke="#facc15" stroke-width="1.5"/>
-                                        <text x="60" y="67" font-size="9.5" font-weight="900" fill="#ffffff" text-anchor="middle" font-family="sans-serif">SMP AS'ADIYAH</text>
-                                        <text x="60" y="90" font-size="11" font-weight="900" fill="#facc15" text-anchor="middle" font-family="sans-serif">AL-ANSHAR</text>
-                                        <text x="60" y="103" font-size="8" font-weight="700" fill="#ecfdf5" text-anchor="middle" font-family="sans-serif">ASSUE</text>
+
+                                        <!-- Kaligrafi Arab Melengkung -->
+                                        <text font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle" font-family="serif">
+                                            <textPath href="#arabic-arc" startOffset="50%">وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَى</textPath>
+                                        </text>
+
+                                        <!-- Matahari Terbit Kuning -->
+                                        <path d="M 112 128 A 39 36 0 0 1 188 128 Z" fill="#ffff00" />
+
+                                        <!-- Garis Horizontal Pembatas Atas & Bawah -->
+                                        <polygon points="28,125 272,125 280,132 20,132" fill="#ffff00" />
+                                        <polygon points="20,183 280,183 275,188 25,188" fill="#ffff00" />
+
+                                        <!-- Ornamen Kuning Bertingkat Kiri & Kanan -->
+                                        <g fill="none" stroke="#ffff00" stroke-width="3.2">
+                                            <ellipse cx="32" cy="175" rx="10" ry="4.5" />
+                                            <ellipse cx="32" cy="166" rx="8.5" ry="4" />
+                                            <ellipse cx="32" cy="158" rx="7" ry="3.5" />
+                                            <ellipse cx="32" cy="150" rx="5.5" ry="3" />
+                                            <path d="M 27 147 Q 32 136 37 147" />
+
+                                            <ellipse cx="268" cy="175" rx="10" ry="4.5" />
+                                            <ellipse cx="268" cy="166" rx="8.5" ry="4" />
+                                            <ellipse cx="268" cy="158" rx="7" ry="3.5" />
+                                            <ellipse cx="268" cy="150" rx="5.5" ry="3" />
+                                            <path d="M 263 147 Q 268 136 273 147" />
+                                        </g>
+
+                                        <!-- Teks Utama: SMP AS'ADIYAH -->
+                                        <text x="150" y="174" font-size="33" font-weight="900" fill="#ffffff" text-anchor="middle" textLength="204" lengthAdjust="spacingAndGlyphs" font-family="sans-serif">
+                                            SMP AS'ADIYAH
+                                        </text>
+
+                                        <!-- Teks Bawah Melengkung: AL-ANSHAR -->
+                                        <text x="150" y="252" font-size="56" font-weight="900" fill="#ffffff" text-anchor="middle" textLength="218" lengthAdjust="spacingAndGlyphs" font-family="sans-serif">
+                                            AL-ANSHAR
+                                        </text>
                                     </svg>
                                     <img id="custom-school-logo" src="" alt="Logo SMP As'adiyah Al-Anshar Assue" class="hidden w-full h-full object-cover">
                                 </div>
@@ -128,14 +179,14 @@
                         </div>
 
                         <div>
-                            <div class="flex flex-wrap items-center gap-1.5">
-                                <span class="px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-[10px] font-extrabold uppercase tracking-wider">
-                                    SMP As'adiyah Al-Anshar Assue
+                            <h1 class="font-display text-lg sm:text-2xl lg:text-[26px] font-extrabold text-emerald-900 leading-tight tracking-tight">
+                                SMP AS'ADIYAH AL-ANSHAR ASSUE
+                            </h1>
+                            <div class="flex flex-wrap items-center gap-2 mt-0.5">
+                                <span class="px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-800 text-xs sm:text-sm font-extrabold">
+                                    <i class="fa-solid fa-square-root-variable mr-1"></i> Lomba Cerdas Cermat Numerasi
                                 </span>
                             </div>
-                            <h1 class="font-display text-lg sm:text-2xl font-bold text-slate-900 leading-tight mt-0.5">
-                                Cerdas Cermat Numerasi
-                            </h1>
                         </div>
                     </div>
 
@@ -657,13 +708,17 @@
     <div id="scoreboard-modal" class="fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-4">
         <div class="bg-gradient-to-br from-emerald-950 via-slate-900 to-emerald-950 border-2 border-yellow-400/50 rounded-3xl max-w-5xl w-full p-6 sm:p-10 text-white shadow-2xl space-y-6 relative">
             <div class="flex items-center justify-between border-b border-white/10 pb-4">
-                <div class="flex items-center gap-3">
-                    <div class="w-11 h-11 rounded-2xl bg-yellow-400 text-emerald-950 flex items-center justify-center text-xl font-black">
+                <div class="flex items-center gap-3.5">
+                    <div class="w-12 h-12 rounded-2xl bg-yellow-400 text-emerald-950 flex items-center justify-center text-xl font-black shrink-0">
                         <i class="fa-solid fa-trophy"></i>
                     </div>
                     <div>
-                        <span class="text-xs font-extrabold uppercase tracking-widest text-yellow-300">SMP As'adiyah Al-Anshar Assue</span>
-                        <h2 class="font-display text-2xl sm:text-3xl font-extrabold">Papan Skor Lomba Cerdas Cermat</h2>
+                        <h2 class="font-display text-xl sm:text-3xl font-extrabold text-yellow-300 tracking-wide">
+                            SMP AS'ADIYAH AL-ANSHAR ASSUE
+                        </h2>
+                        <p class="font-display text-base sm:text-xl font-bold text-white">
+                            Papan Skor Lomba Cerdas Cermat Numerasi
+                        </p>
                     </div>
                 </div>
                 <button onclick="closeScoreboardModal()" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center text-lg transition">
@@ -2075,7 +2130,9 @@
         let usedEnvelopes = { wajib: [], lemparan: [], rebutan: [] };
         let showStageOptions = true;
         let showStageSteps = false;
+        let showStageCorrectAnswer = false;
         let stageSelectedOption = null;
+        let currentStageShuffled = null;
 
         function saveTeams() {
             localStorage.setItem('lcc_teams', JSON.stringify(teams));
@@ -2210,56 +2267,61 @@
             currentRound = roundKey;
             activeEnvelopeIndex = null;
             stageSelectedOption = null;
+            currentStageShuffled = null;
             showStageSteps = false;
+            showStageCorrectAnswer = false;
 
             document.querySelectorAll('.round-tab-btn').forEach(btn => {
                 btn.className = 'round-tab-btn py-2 rounded-lg text-xs font-extrabold text-slate-600 hover:bg-white';
             });
-            const activeBtn = document.getElementById(`round-btn-${roundKey}`);
-            if (activeBtn) {
-                activeBtn.className = 'round-tab-btn py-2 rounded-lg text-xs font-extrabold bg-emerald-700 text-white shadow-sm';
+            const activeRoundBtn = document.getElementById(`round-btn-${roundKey}`);
+            if (activeRoundBtn) {
+                activeRoundBtn.className = 'round-tab-btn py-2 rounded-lg text-xs font-extrabold bg-emerald-700 text-white shadow-sm';
             }
 
-            if (roundKey === 'rebutan') setTimer(10);
-            else setTimer(60);
+            if (roundKey === 'wajib' || roundKey === 'lemparan') {
+                setTimer(60);
+            } else {
+                setTimer(10);
+            }
 
             renderEnvelopes();
-            renderEmptyStageCard();
-        }
-
-        function renderEmptyStageCard() {
             const card = document.getElementById('stage-question-card');
-            if (!card) return;
-            card.innerHTML = `
-                <div class="text-center my-auto py-12 space-y-3">
-                    <div class="w-16 h-16 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center mx-auto text-2xl">
-                        <i class="fa-solid fa-envelope-open-text"></i>
+            if (card) {
+                card.innerHTML = `
+                    <div class="text-center my-auto py-12 space-y-3">
+                        <div class="w-16 h-16 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center mx-auto text-2xl">
+                            <i class="fa-solid fa-envelope-open-text"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-extrabold text-slate-800">Babak ${roundKey.toUpperCase()} Siap</h3>
+                        <p class="text-xs sm:text-sm text-slate-500 max-w-md mx-auto">
+                            Silakan pilih nomor amplop soal di sebelah kiri untuk menampilkan soal beserta 6 pilihan jawaban acak.
+                        </p>
                     </div>
-                    <h3 class="font-display text-xl font-extrabold text-slate-800">Pilih Amplop Soal Babak ${currentRound.toUpperCase()}</h3>
-                    <p class="text-xs sm:text-sm text-slate-500 max-w-md mx-auto">
-                        Klik nomor amplop pada panel kiri untuk menampilkan soal beserta 6 pilihan jawaban interaktif.
-                    </p>
-                </div>
-            `;
+                `;
+            }
         }
 
         function renderEnvelopes() {
             const grid = document.getElementById('envelope-grid');
             if (!grid) return;
-            const total = Math.min(roundConfig[currentRound] || 6, competitionQuestions[currentRound].length);
+            const totalAvailable = competitionQuestions[currentRound].length;
+            const count = Math.min(roundConfig[currentRound] || 6, totalAvailable);
+
             let html = '';
-            for (let i = 0; i < total; i++) {
+            for (let i = 0; i < count; i++) {
                 const isUsed = usedEnvelopes[currentRound].includes(i);
                 const isActive = activeEnvelopeIndex === i;
-                let style = 'bg-emerald-50 hover:bg-emerald-100 text-emerald-900 border-emerald-200';
+                let btnClass = 'bg-emerald-50 hover:bg-emerald-100 border-emerald-200 text-emerald-800';
                 if (isActive) {
-                    style = 'bg-amber-400 text-emerald-950 border-amber-500 ring-2 ring-amber-300';
+                    btnClass = 'bg-amber-400 border-amber-500 text-emerald-950 ring-2 ring-amber-300';
                 } else if (isUsed) {
-                    style = 'bg-slate-100 text-slate-400 border-slate-200 line-through';
+                    btnClass = 'bg-slate-100 border-slate-200 text-slate-400';
                 }
                 html += `
-                    <button onclick="openEnvelope(${i})" class="py-2.5 rounded-xl border font-display font-extrabold text-sm transition ${style}">
-                        #${i + 1}
+                    <button onclick="openEnvelope(${i})" class="py-2.5 rounded-xl border text-xs font-extrabold transition flex flex-col items-center justify-center gap-0.5 ${btnClass}">
+                        <i class="fa-solid ${isUsed ? 'fa-envelope-open' : 'fa-envelope'} text-[11px]"></i>
+                        <span>#${i + 1}</span>
                     </button>
                 `;
             }
@@ -2269,37 +2331,61 @@
         function resetUsedEnvelopes() {
             usedEnvelopes[currentRound] = [];
             activeEnvelopeIndex = null;
+            currentStageShuffled = null;
             renderEnvelopes();
-            renderEmptyStageCard();
-            showToast('Status amplop pada babak ini telah direset.');
+            showToast(`Status amplop babak ${currentRound.toUpperCase()} telah direset.`);
         }
 
         function openEnvelope(index) {
             activeEnvelopeIndex = index;
             stageSelectedOption = null;
             showStageSteps = false;
+            showStageCorrectAnswer = false;
             if (!usedEnvelopes[currentRound].includes(index)) {
                 usedEnvelopes[currentRound].push(index);
             }
+
+            // Acak urutan ke-6 opsi jawaban setiap kali amplop soal dibuka
+            const rawQ = competitionQuestions[currentRound][index];
+            if (rawQ) {
+                const indexedOptions = rawQ.options.map((text, idx) => ({
+                    text,
+                    isCorrect: idx === rawQ.correct
+                }));
+                for (let i = indexedOptions.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [indexedOptions[i], indexedOptions[j]] = [indexedOptions[j], indexedOptions[i]];
+                }
+                currentStageShuffled = {
+                    options: indexedOptions.map(item => item.text),
+                    correct: indexedOptions.findIndex(item => item.isCorrect)
+                };
+            }
+
             renderEnvelopes();
             renderStageQuestion();
         }
 
         function checkStageOption(optIdx) {
             stageSelectedOption = optIdx;
-            const qObj = competitionQuestions[currentRound][activeEnvelopeIndex];
-            if (qObj && optIdx === qObj.correct) {
+            const correctIdx = currentStageShuffled ? currentStageShuffled.correct : 0;
+            if (optIdx === correctIdx) {
                 playCorrectSound();
-                showToast('Jawaban BENAR! Silakan tambahkan poin pada papan skor regu.');
+                showToast('Pilihan BENAR! Silakan tambahkan poin pada papan skor regu.');
             } else {
                 playWrongSound();
-                showToast('Jawaban SALAH! Periksa opsi lain atau lihat pembahasan.', 'error');
+                showToast('Pilihan SALAH! Kunci jawaban tetap tersembunyi hingga tombol "Lihat Jawaban Benar" diklik.', 'error');
             }
             renderStageQuestion();
         }
 
         function toggleStageOptions() {
             showStageOptions = !showStageOptions;
+            renderStageQuestion();
+        }
+
+        function toggleStageCorrectAnswer() {
+            showStageCorrectAnswer = !showStageCorrectAnswer;
             renderStageQuestion();
         }
 
@@ -2312,6 +2398,8 @@
             const card = document.getElementById('stage-question-card');
             if (!card || activeEnvelopeIndex === null) return;
             const qObj = competitionQuestions[currentRound][activeEnvelopeIndex];
+            const activeOptions = currentStageShuffled ? currentStageShuffled.options : qObj.options;
+            const activeCorrect = currentStageShuffled ? currentStageShuffled.correct : qObj.correct;
             const letters = ['A', 'B', 'C', 'D', 'E', 'F'];
 
             card.innerHTML = `
@@ -2326,10 +2414,14 @@
                                 ${qObj.domain}
                             </span>
                         </div>
-                        <div class="flex items-center gap-2">
+                        <div class="flex flex-wrap items-center gap-2">
                             <button onclick="toggleStageOptions()" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-extrabold transition">
                                 <i class="fa-solid ${showStageOptions ? 'fa-eye-slash' : 'fa-eye'} mr-1"></i>
                                 ${showStageOptions ? 'Sembunyikan Opsi' : 'Tampilkan 6 Opsi'}
+                            </button>
+                            <button onclick="toggleStageCorrectAnswer()" class="px-3 py-1.5 rounded-xl ${showStageCorrectAnswer ? 'bg-emerald-700 text-white' : 'bg-emerald-100 hover:bg-emerald-200 text-emerald-900'} text-xs font-extrabold transition">
+                                <i class="fa-solid fa-check-circle mr-1"></i>
+                                ${showStageCorrectAnswer ? 'Sembunyikan Jawaban' : 'Lihat Jawaban yang Benar'}
                             </button>
                             <button onclick="toggleStageSteps()" class="px-3 py-1.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-900 text-xs font-extrabold transition">
                                 <i class="fa-solid fa-lightbulb mr-1"></i>
@@ -2349,25 +2441,33 @@
                     ${showStageOptions ? `
                         <div class="space-y-2">
                             <div class="text-xs font-extrabold uppercase tracking-wider text-slate-400">
-                                6 Pilihan Jawaban (Klik opsi untuk memverifikasi jawaban regu):
+                                6 Pilihan Jawaban (Klik opsi untuk cek benar/salah — kunci hanya muncul jika tombol "Lihat Jawaban yang Benar" diklik):
                             </div>
                             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
-                                ${qObj.options.map((opt, idx) => {
+                                ${activeOptions.map((opt, idx) => {
                                     let optStyle = 'bg-slate-50 hover:bg-slate-100 border-slate-200 text-slate-800';
-                                    if (stageSelectedOption !== null) {
-                                        if (idx === qObj.correct) {
+                                    let badgeStatus = '';
+
+                                    if (showStageCorrectAnswer && idx === activeCorrect) {
+                                        optStyle = 'bg-emerald-600 border-emerald-600 text-white font-extrabold shadow-sm';
+                                        badgeStatus = '<span class="ml-auto text-[10px] px-2 py-0.5 rounded-md bg-white/20 uppercase">Benar</span>';
+                                    } else if (stageSelectedOption === idx) {
+                                        if (idx === activeCorrect) {
                                             optStyle = 'bg-emerald-600 border-emerald-600 text-white font-extrabold shadow-sm';
-                                        } else if (idx === stageSelectedOption) {
+                                            badgeStatus = '<span class="ml-auto text-[10px] px-2 py-0.5 rounded-md bg-white/20 uppercase">Benar</span>';
+                                        } else {
                                             optStyle = 'bg-rose-600 border-rose-600 text-white font-extrabold shadow-sm';
+                                            badgeStatus = '<span class="ml-auto text-[10px] px-2 py-0.5 rounded-md bg-white/20 uppercase">Salah</span>';
                                         }
                                     }
+
                                     return `
-                                        <button onclick="checkStageOption(${idx})"
-                                            class="p-3.5 rounded-2xl border text-left text-sm font-bold transition-all flex items-center gap-3 ${optStyle}">
+                                        <button onclick="checkStageOption(${idx})" class="p-3.5 rounded-2xl border text-left text-sm font-bold transition-all flex items-center gap-2.5 ${optStyle}">
                                             <span class="w-7 h-7 rounded-xl bg-white text-slate-800 text-xs font-extrabold flex items-center justify-center shrink-0 border border-slate-200">
                                                 ${letters[idx]}
                                             </span>
                                             <span>${opt}</span>
+                                            ${badgeStatus}
                                         </button>
                                     `;
                                 }).join('')}
@@ -2375,16 +2475,16 @@
                         </div>
                     ` : ''}
 
-                    <!-- Panel Pembahasan Soal (Opsional untuk Juri) -->
+                    <!-- Panel Pembahasan Juri -->
                     ${showStageSteps ? `
-                        <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 space-y-2">
-                            <div class="text-xs font-extrabold text-emerald-900 uppercase flex items-center gap-1.5">
-                                <i class="fa-solid fa-check-double text-emerald-600"></i> Pembahasan Resmi Dewan Juri:
+                        <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200 space-y-2">
+                            <div class="text-xs font-extrabold uppercase text-amber-900 flex items-center gap-1.5">
+                                <i class="fa-solid fa-chalkboard-teacher"></i> Pembahasan & Kunci Juri:
                             </div>
                             <ol class="space-y-1.5 text-xs sm:text-sm text-slate-800">
                                 ${qObj.steps.map((st, sIdx) => `
                                     <li class="flex items-start gap-2.5">
-                                        <span class="w-5 h-5 rounded-full bg-emerald-700 text-white text-[10px] font-extrabold flex items-center justify-center shrink-0 mt-0.5">${sIdx + 1}</span>
+                                        <span class="w-5 h-5 rounded-full bg-amber-500 text-white text-[10px] font-extrabold flex items-center justify-center shrink-0 mt-0.5">${sIdx + 1}</span>
                                         <span>${st}</span>
                                     </li>
                                 `).join('')}
@@ -2392,48 +2492,27 @@
                         </div>
                     ` : ''}
                 </div>
-
-                <!-- Navigasi Soal Berikutnya -->
-                <div class="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between">
-                    <button onclick="stageSelectedOption = null; renderStageQuestion();" class="text-xs font-bold text-slate-500 hover:text-slate-700">
-                        <i class="fa-solid fa-rotate-left mr-1"></i> Reset Pilihan Jawaban
-                    </button>
-                    <button onclick="openNextEnvelope()" class="px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-extrabold transition flex items-center gap-1.5">
-                        <span>Soal Berikutnya</span> <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </div>
             `;
         }
 
-        function openNextEnvelope() {
-            const total = Math.min(roundConfig[currentRound] || 6, competitionQuestions[currentRound].length);
-            const nextIdx = (activeEnvelopeIndex + 1) % total;
-            openEnvelope(nextIdx);
-        }
-
         // -------------------------------------------------------------
-        // 5. PENGATUR WAKTU MUNDUR (COUNTDOWN TIMER)
+        // 5. PENGATUR WAKTU (COUNTDOWN TIMER)
         // -------------------------------------------------------------
-        let timerDuration = 60;
+        let timerBaseSeconds = 60;
         let timerRemaining = 60;
         let timerInterval = null;
 
         function updateTimerDisplay() {
             const disp = document.getElementById('timer-display');
-            const badge = document.getElementById('timer-status-badge');
             if (!disp) return;
-
             const mins = String(Math.floor(timerRemaining / 60)).padStart(2, '0');
             const secs = String(timerRemaining % 60).padStart(2, '0');
             disp.textContent = `${mins}:${secs}`;
 
             if (timerRemaining <= 5 && timerRemaining > 0) {
                 disp.className = 'font-display text-5xl sm:text-6xl font-extrabold tracking-wider text-rose-500 py-2 animate-pulse';
-            } else if (timerRemaining <= 15 && timerRemaining > 0) {
+            } else if (timerRemaining <= 15) {
                 disp.className = 'font-display text-5xl sm:text-6xl font-extrabold tracking-wider text-amber-400 py-2';
-            } else if (timerRemaining === 0) {
-                disp.className = 'font-display text-5xl sm:text-6xl font-extrabold tracking-wider text-rose-500 py-2';
-                if (badge) badge.textContent = 'WAKTU HABIS';
             } else {
                 disp.className = 'font-display text-5xl sm:text-6xl font-extrabold tracking-wider text-emerald-400 py-2';
             }
@@ -2442,56 +2521,69 @@
         function setTimer(seconds) {
             clearInterval(timerInterval);
             timerInterval = null;
-            timerDuration = seconds;
+            timerBaseSeconds = seconds;
             timerRemaining = seconds;
-            const btn = document.getElementById('timer-start-btn');
-            const badge = document.getElementById('timer-status-badge');
-            if (btn) btn.innerHTML = '<i class="fa-solid fa-play"></i> Mulai';
-            if (badge) badge.textContent = 'SIAP';
             updateTimerDisplay();
+            const startBtn = document.getElementById('timer-start-btn');
+            if (startBtn) startBtn.innerHTML = '<i class="fa-solid fa-play"></i> Mulai';
+            const badge = document.getElementById('timer-status-badge');
+            if (badge) {
+                badge.textContent = 'SIAP';
+                badge.className = 'px-2 py-0.5 rounded bg-slate-800 text-emerald-400';
+            }
         }
 
         function toggleTimer() {
-            const btn = document.getElementById('timer-start-btn');
+            const startBtn = document.getElementById('timer-start-btn');
             const badge = document.getElementById('timer-status-badge');
-
             if (timerInterval) {
                 clearInterval(timerInterval);
                 timerInterval = null;
-                if (btn) btn.innerHTML = '<i class="fa-solid fa-play"></i> Lanjut';
-                if (badge) badge.textContent = 'JEDA';
+                if (startBtn) startBtn.innerHTML = '<i class="fa-solid fa-play"></i> Lanjut';
+                if (badge) {
+                    badge.textContent = 'JEDA';
+                    badge.className = 'px-2 py-0.5 rounded bg-slate-800 text-amber-400';
+                }
             } else {
-                if (timerRemaining <= 0) timerRemaining = timerDuration;
-                if (btn) btn.innerHTML = '<i class="fa-solid fa-pause"></i> Jeda';
-                if (badge) badge.textContent = 'BERJALAN';
+                if (timerRemaining <= 0) timerRemaining = timerBaseSeconds;
+                if (startBtn) startBtn.innerHTML = '<i class="fa-solid fa-pause"></i> Jeda';
+                if (badge) {
+                    badge.textContent = 'BERJALAN';
+                    badge.className = 'px-2 py-0.5 rounded bg-emerald-900 text-emerald-300';
+                }
                 timerInterval = setInterval(() => {
                     timerRemaining--;
                     updateTimerDisplay();
                     if (timerRemaining <= 3 && timerRemaining > 0) {
-                        playTone(660, 0.08, 'sine');
+                        playTone(750, 0.08, 'sine');
                     }
                     if (timerRemaining <= 0) {
                         clearInterval(timerInterval);
                         timerInterval = null;
-                        if (btn) btn.innerHTML = '<i class="fa-solid fa-play"></i> Mulai';
                         playTimeUpSound();
-                        showToast('Waktu menjawab telah habis!', 'warning');
+                        if (startBtn) startBtn.innerHTML = '<i class="fa-solid fa-play"></i> Mulai';
+                        if (badge) {
+                            badge.textContent = 'WAKTU HABIS';
+                            badge.className = 'px-2 py-0.5 rounded bg-rose-900 text-rose-300';
+                        }
+                        showToast('Waktu pengerjaan telah habis!', 'warning');
                     }
                 }, 1000);
             }
         }
 
         function resetTimer() {
-            setTimer(timerDuration);
+            setTimer(timerBaseSeconds);
         }
 
         // -------------------------------------------------------------
-        // 6. MODAL SKOR PROYEKtor & MODAL PENGATURAN LOMBA
+        // 6. MODAL SKOR PROYEKTOR & PENGATURAN LOMBA
         // -------------------------------------------------------------
         function openScoreboardModal() {
             renderAllScoreboards();
             document.getElementById('scoreboard-modal').classList.remove('hidden');
         }
+
         function closeScoreboardModal() {
             document.getElementById('scoreboard-modal').classList.add('hidden');
         }
@@ -2500,26 +2592,25 @@
             document.getElementById('cfg-count-wajib').value = roundConfig.wajib;
             document.getElementById('cfg-count-lemparan').value = roundConfig.lemparan;
             document.getElementById('cfg-count-rebutan').value = roundConfig.rebutan;
-            renderSettingsTeamsList();
+            renderSettingsTeams();
             document.getElementById('settings-modal').classList.remove('hidden');
         }
+
         function closeSettingsModal() {
             document.getElementById('settings-modal').classList.add('hidden');
         }
 
-        function renderSettingsTeamsList() {
+        function renderSettingsTeams() {
             const list = document.getElementById('settings-teams-list');
             if (!list) return;
             list.innerHTML = teams.map((t, idx) => `
                 <div class="flex items-center gap-2">
-                    <span class="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-800 text-xs font-extrabold flex items-center justify-center shrink-0">
-                        ${idx + 1}
-                    </span>
+                    <span class="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-800 text-xs font-extrabold flex items-center justify-center shrink-0">${idx + 1}</span>
                     <input type="text" value="${t.name}" onchange="renameTeam(${t.id}, this.value)"
-                        class="flex-grow px-3 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm font-bold">
+                        class="flex-grow px-3 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm font-bold text-slate-800 focus:border-emerald-600 focus:outline-none">
                     ${teams.length > 2 ? `
-                        <button onclick="removeTeam(${t.id})" class="p-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-600 text-xs">
-                            <i class="fa-solid fa-trash"></i>
+                        <button onclick="removeTeam(${t.id})" class="w-9 h-9 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-600 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-trash-can text-xs"></i>
                         </button>
                     ` : ''}
                 </div>
@@ -2528,42 +2619,49 @@
 
         function renameTeam(id, newName) {
             const t = teams.find(item => item.id === id);
-            if (t && newName.trim()) t.name = newName.trim();
+            if (t && newName.trim()) {
+                t.name = newName.trim();
+            }
         }
 
         function addTeam() {
-            const nextNum = teams.length + 1;
-            teams.push({ id: Date.now(), name: `Regu ${nextNum}`, score: 0 });
-            renderSettingsTeamsList();
+            if (teams.length >= 8) {
+                showToast('Maksimal 8 regu dalam satu sesi lomba.', 'warning');
+                return;
+            }
+            const nextId = Date.now();
+            teams.push({ id: nextId, name: `Regu ${teams.length + 1}`, score: 0 });
+            renderSettingsTeams();
         }
 
         function removeTeam(id) {
-            if (teams.length <= 2) return;
             teams = teams.filter(t => t.id !== id);
-            renderSettingsTeamsList();
+            renderSettingsTeams();
         }
 
         function saveSettings() {
-            roundConfig.wajib = Math.max(1, Math.min(12, parseInt(document.getElementById('cfg-count-wajib').value) || 6));
-            roundConfig.lemparan = Math.max(1, Math.min(12, parseInt(document.getElementById('cfg-count-lemparan').value) || 6));
-            roundConfig.rebutan = Math.max(1, Math.min(12, parseInt(document.getElementById('cfg-count-rebutan').value) || 8));
+            roundConfig.wajib = Math.min(12, Math.max(1, parseInt(document.getElementById('cfg-count-wajib').value) || 6));
+            roundConfig.lemparan = Math.min(12, Math.max(1, parseInt(document.getElementById('cfg-count-lemparan').value) || 6));
+            roundConfig.rebutan = Math.min(12, Math.max(1, parseInt(document.getElementById('cfg-count-rebutan').value) || 8));
+
             localStorage.setItem('lcc_round_config', JSON.stringify(roundConfig));
             saveTeams();
             renderEnvelopes();
             closeSettingsModal();
-            showToast('Pengaturan regu & jumlah soal berhasil disimpan!');
+            showToast('Pengaturan regu dan jumlah soal berhasil disimpan!');
         }
 
         // -------------------------------------------------------------
         // INISIALISASI SAAT HALAMAN DIMUAT
         // -------------------------------------------------------------
-        window.onload = function() {
+        window.addEventListener('DOMContentLoaded', () => {
             initSchoolLogo();
             selectDomain('bilangan');
             renderContohSoal();
+            updateLatihanScoreBadge();
             renderAllScoreboards();
             updateTimerDisplay();
-        };
+        });
     </script>
 </body>
 </html>
